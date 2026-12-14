@@ -54,6 +54,6 @@ If this policy changes, the new version will be posted on this page with a new e
 
 ## Contact
 
-[contact email]
+privacy@jporeda.com
 
 ---
