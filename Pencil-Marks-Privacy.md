@@ -1,6 +1,6 @@
 # Pencil Marks Privacy Policy
 
-**Effective December 28, 2026**
+**Effective December 29, 2026**
 
 Pencil Marks is a scratchpad for logic puzzles on iPhone and iPad. This policy
 says what the app does with your information.
@@ -13,6 +13,7 @@ it, unless you choose to share it.**
 
 - Your puzzles, clues, marks and notes.
 - Your series, with their folders, categories, items, properties and icons.
+- The photos you take in a series, and their names.
 - Your tags, and what you put in the archive.
 - A few settings, such as which puzzle was open last. These stay on the device.
 
@@ -22,9 +23,9 @@ no accounts of its own, no ads, no analytics and no tracking.
 ## iCloud
 
 If you are signed in to iCloud on your device, the app also keeps your puzzles,
-series, folders and tags in your private iCloud storage. This keeps them safe if
-you lose your device, and shows them on your other devices that use the same
-Apple Account.
+series, their photos, folders and tags in your private iCloud storage. This keeps
+them safe if you lose your device, and shows them on your other devices that use
+the same Apple Account.
 
 - Only you can get to this storage. We can't.
 - Apple stores the data, and
@@ -39,8 +40,8 @@ Without iCloud the app works the same, and your data stays on your device.
 
 ## The camera, photos and files
 
-- **Camera.** If you scan a puzzle page, the app uses the camera, after you
-  allow it. You can change this at any time in the Settings app.
+- **Camera.** If you scan a puzzle page or take a photo in a series, the app uses
+  the camera, after you allow it. You can change this at any time in the Settings app.
 - **Photos.** If you choose a photo, the app gets only the picture you pick. It
   can't see the rest of your library.
 - **Files.** If you import a file, the app reads only the files you pick.
@@ -54,6 +55,11 @@ step by step, a photo you have taken waits on your device until the app has
 read it, and is deleted then. A small picture of a word the app couldn't read
 is kept until you have checked that page. These are not put in iCloud or in
 backups.
+
+Photos you take in a series are kept, so you can look at them while you solve.
+They stay on your device, in your own iCloud account if you use it, and in
+backups of your device, until you delete them or the series. They are not put in
+your photo library.
 
 ## Other ways information leaves your device
 
@@ -73,7 +79,8 @@ We don't sell or share information about you with anyone.
 
 ## Deleting your information
 
-You can delete puzzles and series in the app. With iCloud on, they are deleted
+You can delete puzzles, series and the photos in a series in the app. Deleting a
+series deletes its photos. With iCloud on, they are deleted
 from iCloud and from your other devices too.
 
 Deleting the app deletes what it keeps on that device, but not what is in
